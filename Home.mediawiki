@@ -1,5 +1,7 @@
 Welcome to the 7-studs wiki!
 
+[Find out how this wiki works in comparison to MediaWiki :-) ]
+
 [Steps to build newly checked out project]
 
 [Steps to start/stop server]
