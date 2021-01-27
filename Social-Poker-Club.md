@@ -19,9 +19,9 @@ You can reach us at feedback@socialpoker.club with bug reports, suggestions, pra
 To start a game, choose a room name, enter your player name and click Join
 
 # Links
-* [Getting started](https://github.com/nanowireUK/7-studs/wiki/SPC---Getting-Started)
-* [Why we chose Seven Card Stud](https://github.com/nanowireUK/7-studs/wiki/SPC---Why-Seven-Card)
-* [How we play](https://github.com/nanowireUK/7-studs/wiki/SPC---How-We-Play)
+* [Getting started](https://github.com/nanowireUK/7-studs/wiki/Getting-Started)
+* [Why we chose Seven Card Stud](https://github.com/nanowireUK/7-studs/wiki/Why-Seven-Card)
+* [How we play](https://github.com/nanowireUK/7-studs/wiki/How-We-Play)
 * Our local rules
 * Resources for Seven Card Stud Poker
 * About Us
