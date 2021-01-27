@@ -16,6 +16,9 @@ It does cost money to keep it all running so if you find it useful any donations
 * How we play
 * Our local rules
 * Seven Card Stud resources
+* About Us
+* Feedback
+* Donations
 
 
 
