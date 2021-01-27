@@ -20,7 +20,7 @@ To start a game, choose a room name, enter your player name and click Join
 
 # Links
 
-* Why we chose Seven Card Stud
+* [Why we chose Seven Card Stud](Why we chose Seven Card Stud)
 * How we play
 * Our local rules
 * Seven Card Stud resources
