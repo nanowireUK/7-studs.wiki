@@ -10,8 +10,3 @@
 1. Open the start page https://socialpoker.club/ and type in the room name, or just open the room-specific URL
 1. Enter your unique player name (ideally properly capitalised) and click **Join**
 1. Wait for the room admin to start the game
-
-
-
-
-
