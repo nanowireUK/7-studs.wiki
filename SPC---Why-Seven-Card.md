@@ -1,0 +1,1 @@
+We’re not expert poker players, we just like to play poker together, and we have found that seven card stud makes for more interesting hands and more player involvement compared to five card or Texas Hold ‘Em. We may one day look to expand to other games but for now that’s all we plan to support.
