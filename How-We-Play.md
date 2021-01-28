@@ -8,10 +8,11 @@ We've tried a few ways of playing
 * We've also tried the 'money game' approach where the amount you are left with at the end is how you determine how well you have done
 * You'd probably want to play this for longer than just 45 minutes
 * Most of us found this less satisfying but maybe purists will enjoy this more
-# Lucky-dip
-* We've also tried lucky-dip games where everyone goes all-in straight away
-* We use these for quick wins or to see who sits out for a round
 # More than eight players
 * The game supports a maximum of eight players in any one game
-* We (may) have had up to ten players taking part with one or two players sitting out for each round
-### The game supports a maximum of eight players at one time
+* We have had up to ten players taking part with one or two players sitting out for each round
+# Lucky-dip
+* We've also tried lucky-dip games where everyone goes all-in straight away and the best hand wins
+* We use these for quick wins at the end of an evening or to 'draw straws' see who sits out for a round
+
+
