@@ -1,4 +1,4 @@
-We've tried a few ways of playing
+We've tried a few ways of playing. We'd love to hear more suggestions.
 ### Multiple quick races
 * An evening consisting of a series of four or five timed games where each is a race to be the winner
 * We agree a finish time, usually around 45 minutes after the start
