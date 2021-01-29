@@ -22,8 +22,8 @@ To start a game, choose a room name, enter your player name and click Join
 * [Getting started](https://github.com/nanowireUK/7-studs/wiki/Getting-Started)
 * [Why we chose Seven Card Stud](https://github.com/nanowireUK/7-studs/wiki/Why-Seven-Card)
 * [How we play](https://github.com/nanowireUK/7-studs/wiki/How-We-Play)
+* [Resources](https://github.com/nanowireUK/7-studs/wiki/Resources) for Seven Card Stud Poker
 * Our local rules
-* Resources for Seven Card Stud Poker
 * About Us
 * Donations
 
