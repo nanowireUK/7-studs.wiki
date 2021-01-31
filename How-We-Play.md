@@ -17,5 +17,9 @@ We've tried a few ways of playing. We'd love to hear more suggestions.
 ### Lucky-dip
 * We've also tried lucky-dip games where everyone goes all-in straight away and the best hand wins
 * We use these for quick wins at the end of an evening or to 'draw straws' see who sits out for a round
+### Limit game
+* In serious games there are complicated rules around how much you can raise at any point 
+* For example, 1 chip for the ante, 2 for a bring-in, 5 for the 'small bet', 10 for the 'big bet' and max 4 raises in a betting round
+* We may introduce a game mode that enforces this but for now if you want to play this way you will need to manage it yourselves  
 
 
